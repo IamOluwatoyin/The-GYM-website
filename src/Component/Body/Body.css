@@ -1,0 +1,338 @@
+.Body-holder{
+  background-color: green;
+}
+.holder{
+  width: 100%;
+  height: max-content;
+  background: #151515;
+  display: flex;
+  flex-direction: column;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  
+}
+h4{ 
+  margin-top: 40px;
+  color: #f36100;
+  font-size: 16px;
+  font-family: "Muli" sans-serif;
+  text-transform: uppercase;
+  font-weight: 700px;
+  text-align: center;
+}
+h2{
+  color: #fff;
+  font-size: 32px;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: "Oswald" sans-serif;
+  margin-top: 8px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.section-container{
+  width: 100%;
+  background-color:#151515
+}
+.banner-style{
+  position: relative;
+  
+}
+.banner-style img{
+  width: 100%;
+  display: block;
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+
+}
+.banner-content{
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+  align-items: center;
+  justify-content: center;
+}
+.banner-content h1{
+  font-size: 48px;
+  font-weight: 700px;
+  font-family: "Oswald", sans-serif;
+  margin-bottom: 20px;
+}
+.banner-content span{
+  font-size: 20px;
+  color: #c4c4c4;
+  font-weight: 700;
+  margin-bottom: 45px;
+}
+.banner-content button {
+  width: 30%;
+  height: 5rem;
+  background: transparent;
+  border: 2px solid #f36100;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  display: inline-block;
+  line-height: normal;
+}
+.banner-content button:hover{
+  background-color: #f36100;
+}
+
+.article-container{
+  width: 100%;
+  height: max-content;
+  background: #fff;
+  background: #151515;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0px;
+  margin-top: 45px;
+  
+}
+.article-container h4{
+
+  color: #f36100;
+  font-size: 16px;
+  font-family: "Muli" sans-serif;
+  text-transform: uppercase;
+  font-weight: 700px;
+  text-align: center;
+  
+}
+.article-container h2{
+  color: #fff;
+  font-size: 32px;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: "Oswald" sans-serif;
+  margin-top: 8px;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.card-list{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  /* background-color: red; */
+}
+.card-container{
+  width: 45vh;
+  height: 100%;
+  border: 1px solid #464646;
+  padding: 40px 30px 52px;
+  margin: 20px;
+  transform: skewY(-4deg);
+
+}
+.card-container:hover{
+  background-color: #fff;
+  color: #0a0a0a;
+
+}
+.card-content{
+  transform: skewY(4deg);
+  text-align: center;
+}
+.card-content h3{
+  color: #fff;
+  font-weight: 600;
+  font-size: 28px;
+  margin-bottom: 16px;
+  font-family: "Muli" sans-serif;
+}
+.card-content h1{
+  font-size: 60px;
+  font-family: "Oswald" sans-serif;
+  color: #f36100;
+  font-weight: 600;
+}
+.card-content span{
+  color: #c4c4c4;
+  font-size: 20px;
+  font-weight: 700;
+}
+.list-style{
+  list-style: none;
+  margin-top: 40px;
+}
+li{
+  display: list-item;
+  color: #c4c4c4;
+  font-size: 16px;
+  font-family: "Muli", sans-serif;
+  line-height: 3;
+}
+.card-icon{
+ display: block;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  margin-left: 12%;
+}
+.card-button{
+  transform: skewY(4deg);
+  padding: 17px 30px 16px;
+  background: #464646;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  display: flex;
+  line-height: normal;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+.card-container:hover .card-button {
+  background-color: #f36100;
+}
+
+.card-container:hover .card-icon {
+  opacity: 1;
+}
+
+
+ @media screen and (max-width:900px){
+  /* .Body-holder{
+    width: ;
+  } */
+
+  .arrow-box {
+  width: 30px;
+  height: 40px;
+  background: #202020;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px; 
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+  .banner-content{
+  position: absolute;
+  top: 30%;
+  left: 20%;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+  align-items: center;
+  justify-content: center;
+}
+  .banner-content h1{
+  font-size: 30px;
+  font-weight: 700px;
+  font-family: "Oswald", sans-serif;
+  margin-bottom: 20px;
+}
+.banner-content span{
+  font-size: 20px;
+  color: #c4c4c4;
+  font-weight: 700;
+  margin-bottom: 45px;
+}
+.card-list{
+  background-color: red;
+}
+}
+
+@media screen and (max-width:476px){
+  .offer-card {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    width: min-content;
+  }
+  
+  .banner-content{
+  position: absolute;
+  top: 20%;
+  left: 20%;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+  align-items: center;
+  justify-content: center;
+}
+  .banner-content h1{
+  font-size: 20px;
+  font-weight: 700px;
+  font-family: "Oswald", sans-serif;
+  margin-bottom: 20px;
+}
+.banner-content span{
+  font-size: 10px;
+  color: #c4c4c4;
+  font-weight: 700;
+  margin-bottom: 45px;
+}
+.banner-content button {
+  padding: 5px 8px 5px;
+  background: transparent;
+  border: 2px solid #f36100;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  display: inline-block;
+  line-height: normal;
+  margin-bottom: 60px;
+}
+.banner-content button:hover{
+  background-color: #f36100;
+}
+.card-list{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-direction: column;
+}
+
+}
+@media screen and (max-width:414px){
+  .text-style p {
+    font-size: 16px;
+  }
+  .text-style h3 {
+    font-size: 10px;
+  }
+}
+@media screen and (max-width:320px){
+  .text-style p {
+    font-size: 14px;
+  }
+  .text-style h3 {
+    font-size: 9px;
+  }
+  .banner-style img{
+  width: 100vh;
+  display: flex;
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+
+}
+} 
+
